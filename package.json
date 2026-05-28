@@ -1,0 +1,27 @@
+{
+  "name": "opencode-goal-plugin",
+  "version": "0.1.0",
+  "description": "/goal plugin for opencode — autonomous multi-turn task execution with create_goal, update_goal, get_goal tools",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "skills"
+  ],
+  "dependencies": {
+    "zod": "^3.24.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": ">=1.15.0"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "goal",
+    "autonomous",
+    "task"
+  ]
+}
